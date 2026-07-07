@@ -1,0 +1,6 @@
+{
+  "name": "Memory Kings Support",
+  "description": "Sistema de gestión de tickets y mesa de ayuda para Memory Kings, diseñado para optimizar el soporte técnico de hardware y componentes informáticos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
